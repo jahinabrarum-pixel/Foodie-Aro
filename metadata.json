@@ -1,0 +1,8 @@
+{
+  "name": "Foodie Aro",
+  "description": "Foodie Aro — Bangladesh's modern food delivery platform for curated restaurants, authentic Kacchi & fast food, live order tracking, and multi-role operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
